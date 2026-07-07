@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kabileshvarsan P K — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">KV<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="home">
+    <div class="home-bg-circle c1"></div>
+    <div class="home-bg-circle c2"></div>
+    <div class="home-content">
+      <div class="home-text">
+        <div class="badge">Open to Internships</div>
+        <h1>Hi, I'm <span>Kabileshvarsan P K</span></h1>
+        <h2>Full Stack <span class="highlight">Developer</span></h2>
+        <p>Pre-final year IT student at KPR College of Arts Science and Research, building full-stack systems end to end — from database schema to the pixel. MERN & Java, with a UI/UX lens.</p>
+        <div class="home-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="https://github.com/kabilesh223" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/kabileshvarsan-pk" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
+        </div>
+        <div class="home-socials">
+          <!-- GitHub -->
+          <a href="https://github.com/kabilesh223" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/kabileshvarsan-pk" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="home-visual">
+        <div class="avatar-ring">
+          <div class="avatar">KV</div>
+        </div>
+        <div class="floating-card fc1">
+          <div class="fc-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div>
+            <strong>MERN Stack</strong>
+            <p>Full Stack</p>
+          </div>
+        </div>
+        <div class="floating-card fc2">
+          <div class="fc-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c3.33 1.67 8.67 1.67 12 0v-5"/></svg>
+          </div>
+          <div>
+            <strong>Graduating</strong>
+            <p>2027</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Who I Am</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-avatar">KV</div>
+          <div class="about-skills-tags">
+            <span>React</span><span>Node.js</span><span>Express</span>
+            <span>MongoDB</span><span>Java</span><span>Spring Boot</span>
+            <span>Tailwind</span><span>Figma</span><span>Vite</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3>Learning by shipping full systems</h3>
+          <p>I'm a pre-final year student in the Department of Information Technology at KPR College of Arts Science and Research, Coimbatore, graduating in 2027. My focus is full-stack web development — I spend most of my time in the MERN stack, with Java and Spring Boot for backend systems that need stronger typing and structure.</p>
+          <p>Alongside development, I've been building out UI/UX skills through hands-on design work in Figma. I like treating a product as one continuous system — schema, API, and interface designed together rather than bolted on at the end.</p>
+          <div class="about-stats">
+            <div class="stat-box">
+              <strong>MERN</strong>
+              <span>Core Stack</span>
+            </div>
+            <div class="stat-box">
+              <strong>Java</strong>
+              <span>Spring Boot</span>
+            </div>
+            <div class="stat-box">
+              <strong>Figma</strong>
+              <span>UI / UX</span>
+            </div>
+            <div class="stat-box">
+              <strong>2027</strong>
+              <span>Graduating</span>
+            </div>
+          </div>
+          <div class="info-grid">
+            <div class="info-item"><span class="info-label">Based in</span><span>Chennai, Tamil Nadu, India</span></div>
+            <div class="info-item"><span class="info-label">College</span><span>KPR College of Arts Science and Research</span></div>
+            <div class="info-item"><span class="info-label">Core Stack</span><span>MongoDB · Express · React · Node</span></div>
+            <div class="info-item"><span class="info-label">Also writes</span><span>Java, Spring Boot</span></div>
+            <div class="info-item"><span class="info-label">Seeking</span><span class="available">Full Stack Developer Internship</span></div>
+          </div>
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary">Let's Talk</a>
+            <a href="#projects" class="btn btn-ghost">See Projects</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What I've Built</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <p class="section-sub">Two projects, two different disciplines</p>
+      </div>
+
+      <div class="pj-list">
+
+        <!-- Project 01 -->
+        <div class="pj-item">
+          <div class="pj-visual pj-v1">
+            <div class="pj-number">01</div>
+            <div class="pj-badge-status">Live Site</div>
+            <div class="pj-mockup">
+              <div class="pj-browser">
+                <div class="pj-browser-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="pj-browser-body">
+                  <div class="pj-line w80"></div>
+                  <div class="pj-line w60"></div>
+                  <div class="pj-line w90"></div>
+                  <div class="pj-line w50"></div>
+                  <div class="pj-line w70"></div>
+                  <div class="pj-line w40"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-info">
+            <div class="pj-top">
+              <span class="pj-cat">Web Development</span>
+              <span class="pj-year">2024</span>
+            </div>
+            <h3>Lumière — Fine Dining Website</h3>
+            <p>Multi-page restaurant site for a fictional fine dining establishment — dedicated pages for the story, chef, menu, offers, and reviews. Built on hand-written semantic HTML and a scoped CSS architecture with zero frameworks.</p>
+            <div class="pj-details">
+              <div class="pj-detail-row"><span class="pj-dl">Markup</span><span>Semantic HTML5</span></div>
+              <div class="pj-detail-row"><span class="pj-dl">Styling</span><span>CSS3, BEM structure</span></div>
+              <div class="pj-detail-row"><span class="pj-dl">Behaviour</span><span>Vanilla JavaScript</span></div>
+              <div class="pj-detail-row"><span class="pj-dl">Pages</span><span>About · Chef · Menu · Offers · Reviews</span></div>
+            </div>
+            <div class="pj-stack">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>BEM</span>
+            </div>
+            <div class="pj-actions">
+              <a href="https://github.com/kabilesh223" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pj-divider"></div>
+
+        <!-- Project 02 -->
+        <div class="pj-item pj-item-reverse">
+          <div class="pj-visual pj-v2">
+            <div class="pj-number">02</div>
+            <div class="pj-badge-status">UI/UX Design</div>
+            <div class="pj-mockup">
+              <div class="pj-phone">
+                <div class="pj-phone-notch"></div>
+                <div class="pj-phone-body">
+                  <div class="pj-phone-img"></div>
+                  <div class="pj-line w70"></div>
+                  <div class="pj-line w50"></div>
+                  <div class="pj-phone-row">
+                    <div class="pj-chip"></div>
+                    <div class="pj-chip"></div>
+                  </div>
+                  <div class="pj-phone-btn"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-info">
+            <div class="pj-top">
+              <span class="pj-cat">Figma Design</span>
+              <span class="pj-year">2024</span>
+            </div>
+            <h3>Food Ordering App</h3>
+            <p>A full UI/UX design project — complete interface system for a food ordering experience designed and prototyped in Figma. Covers the full user flow from browsing restaurants to checkout and order tracking.</p>
+            <div class="pj-details">
+              <div class="pj-detail-row"><span class="pj-dl">Tool</span><span>Figma</span></div>
+              <div class="pj-detail-row"><span class="pj-dl">Deliverable</span><span>High-fidelity prototype</span></div>
+              <div class="pj-detail-row"><span class="pj-dl">Focus</span><span>Ordering & checkout flow</span></div>
+            </div>
+            <div class="pj-stack">
+              <span>Figma</span><span>Prototyping</span><span>UI Design</span><span>UX Research</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== JOURNEY ===== -->
+  <section id="journey" class="journey section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">My Path</p>
+        <h2 class="section-title">My <span>Journey</span></h2>
+        <p class="section-sub">Checkpoints, not a resume — how the stack below got built, one layer at a time.</p>
+      </div>
+
+      <div class="timeline active">
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>IT Undergraduate — KPR College</h3>
+                <p class="tl-company">KPR College of Arts Science and Research, Coimbatore</p>
+              </div>
+              <span class="tl-date">2023 – 2027</span>
+            </div>
+            <p>Started the B.Sc. Information Technology program at KPR College of Arts Science and Research, Coimbatore — graduating 2027.</p>
+            <div class="tl-tags"><span>B.Sc. IT</span><span>Coimbatore</span><span>2027</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>Full-Stack (MERN) Traineeship</h3>
+                <p class="tl-company">MYM — Credential: MYMFSM2036</p>
+              </div>
+              <span class="tl-date">Traineeship</span>
+            </div>
+            <p>Completed a MERN traineeship with MYM — MongoDB, Express, React, and Node.js as one connected pipeline.</p>
+            <div class="tl-tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>UI/UX Design Traineeship</h3>
+                <p class="tl-company">MYM — Mentor: Sanjith Baburaj · Credential: MYMUIUXDS2211</p>
+              </div>
+              <span class="tl-date">Traineeship</span>
+            </div>
+            <p>Trained in UI/UX design under mentor Sanjith Baburaj at MYM, adding a design layer to how I plan every build.</p>
+            <div class="tl-tags"><span>Figma</span><span>UI Design</span><span>UX</span><span>Prototyping</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>AI Tools & ChatGPT Workshop</h3>
+                <p class="tl-company">be10x</p>
+              </div>
+              <span class="tl-date">Workshop</span>
+            </div>
+            <p>Completed a workshop on AI tools with be10x, folding AI-assisted workflows into day-to-day development.</p>
+            <div class="tl-tags"><span>AI Tools</span><span>ChatGPT</span><span>Productivity</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>Building Full-Stack, in Production</h3>
+                <p class="tl-company">Truck Trip Management System — Render + Vercel</p>
+              </div>
+              <span class="tl-date">Deployed</span>
+            </div>
+            <p>Shipped the Truck Trip Management System end to end — Spring Boot + React, JWT auth, deployed on Render and Vercel — and designed multi-page sites and app interfaces alongside it.</p>
+            <div class="tl-tags"><span>Spring Boot</span><span>React</span><span>JWT</span><span>Render</span><span>Vercel</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-dot active-dot"></div>
+          <div class="tl-card tl-card-active">
+            <div class="tl-header">
+              <div>
+                <h3>Seeking a Full Stack Developer Internship</h3>
+                <p class="tl-company">Currently open to opportunities</p>
+              </div>
+              <span class="tl-date tl-date-now">Now</span>
+            </div>
+            <p>Currently looking for an internship to apply this stack — MongoDB, Express, React, Node, and Java/Spring Boot — on a real product team.</p>
+            <div class="tl-tags"><span>Open to Work</span><span>Full Stack</span><span>Internship</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT DETAIL ===== -->
+  <section id="contact" class="contact section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Say Hello</p>
+        <h2 class="section-title">Contact <span>Detail</span></h2>
+        <p class="section-sub">Open to Full Stack Developer internships and collaborative projects — reach out through any of the channels below.</p>
+      </div>
+      <div class="contact-solo">
+
+        <div class="contact-left">
+          <h3>Let's build something together</h3>
+          <p>I'm currently seeking a full-stack internship where I can apply my MERN and Java/Spring Boot skills on a real product team. Open to full-time roles after graduating in 2027.</p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              </div>
+              <div class="cc-info">
+                <strong>Location</strong>
+                <span>Tiruppur, Tamil Nadu, India</span>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c3.33 1.67 8.67 1.67 12 0v-5"/></svg>
+              </div>
+              <div class="cc-info">
+                <strong>College</strong>
+                <span>KPR College of Arts Science and Research</span>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div class="cc-info">
+                <strong>LinkedIn</strong>
+                <a href="https://www.linkedin.com/in/kabileshvarsan-pk" target="_blank" rel="noopener noreferrer">linkedin.com/in/kabileshvarsan-pk</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </div>
+              <div class="cc-info">
+                <strong>GitHub</strong>
+                <a href="https://github.com/kabilesh223" target="_blank" rel="noopener noreferrer">github.com/kabilesh223</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+              </div>
+              <div class="cc-info">
+                <strong>Email</strong>
+                <a href="mailto:kabileshvarsanpk@gmail.com">kabileshvarsanpk@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div class="cc-info">
+                <strong>Status</strong>
+                <span class="available">Open to Internships</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#home" class="logo">KV<span>.</span></a>
+        <p>© 2026 Kabileshvarsan P K — Built with HTML & CSS</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('form-success').style.display = 'block';
+      e.target.reset();
+    }
+
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 80) current = s.id;
+      });
+      document.querySelectorAll('.nav-links a').forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
