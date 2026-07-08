@@ -12,7 +12,7 @@
   <!-- ===== NAVBAR ===== -->
   <nav class="navbar">
     <div class="nav-container">
-      <a href="#home" class="logo">KV<span>.</span></a>
+      <a href="#home" class="logo"><span>.</span></a>
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -28,12 +28,13 @@
 
   <!-- ===== HOME ===== -->
   <section id="home" class="home">
+    <canvas id="particles"></canvas>
     <div class="home-bg-circle c1"></div>
     <div class="home-bg-circle c2"></div>
     <div class="home-content">
       <div class="home-text">
         <div class="badge">Open to Internships</div>
-        <h1>Hi, I'm <span>Kabileshvarsan P K</span></h1>
+        <h1>Hi, I'm <span><span class="typed-name"></span></span></h1>
         <h2>Full Stack <span class="highlight">Developer</span></h2>
         <p>Pre-final year IT student at KPR College of Arts Science and Research, building full-stack systems end to end — from database schema to the pixel. MERN & Java, with a UI/UX lens.</p>
         <div class="home-actions">
@@ -85,12 +86,12 @@
   <!-- ===== ABOUT ===== -->
   <section id="about" class="about section">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <p class="section-tag">Who I Am</p>
         <h2 class="section-title">About <span>Me</span></h2>
       </div>
       <div class="about-grid">
-        <div class="about-card">
+        <div class="about-card reveal reveal-left">
           <div class="about-avatar">KV</div>
           <div class="about-skills-tags">
             <span>React</span><span>Node.js</span><span>Express</span>
@@ -98,7 +99,7 @@
             <span>Tailwind</span><span>Figma</span><span>Vite</span>
           </div>
         </div>
-        <div class="about-content">
+        <div class="about-content reveal reveal-right">
           <h3>Learning by shipping full systems</h3>
           <p>I'm a pre-final year student in the Department of Information Technology at KPR College of Arts Science and Research, Coimbatore, graduating in 2027. My focus is full-stack web development — I spend most of my time in the MERN stack, with Java and Spring Boot for backend systems that need stronger typing and structure.</p>
           <p>Alongside development, I've been building out UI/UX skills through hands-on design work in Figma. I like treating a product as one continuous system — schema, API, and interface designed together rather than bolted on at the end.</p>
@@ -139,7 +140,7 @@
   <!-- ===== PROJECTS ===== -->
   <section id="projects" class="projects section section-alt">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <p class="section-tag">What I've Built</p>
         <h2 class="section-title">My <span>Projects</span></h2>
         <p class="section-sub">Two projects, two different disciplines</p>
@@ -148,7 +149,7 @@
       <div class="pj-list">
 
         <!-- Project 01 -->
-        <div class="pj-item">
+        <div class="pj-item reveal reveal-left">
           <div class="pj-visual pj-v1">
             <div class="pj-number">01</div>
             <div class="pj-badge-status">Live Site</div>
@@ -193,7 +194,7 @@
         <div class="pj-divider"></div>
 
         <!-- Project 02 -->
-        <div class="pj-item pj-item-reverse">
+        <div class="pj-item pj-item-reverse reveal reveal-right">
           <div class="pj-visual pj-v2">
             <div class="pj-number">02</div>
             <div class="pj-badge-status">UI/UX Design</div>
@@ -239,7 +240,7 @@
   <!-- ===== JOURNEY ===== -->
   <section id="journey" class="journey section">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <p class="section-tag">My Path</p>
         <h2 class="section-title">My <span>Journey</span></h2>
         <p class="section-sub">Checkpoints, not a resume — how the stack below got built, one layer at a time.</p>
@@ -344,7 +345,7 @@
   <!-- ===== CONTACT DETAIL ===== -->
   <section id="contact" class="contact section section-alt">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <p class="section-tag">Say Hello</p>
         <h2 class="section-title">Contact <span>Detail</span></h2>
         <p class="section-sub">Open to Full Stack Developer internships and collaborative projects — reach out through any of the channels below.</p>
@@ -435,16 +436,110 @@
   </footer>
 
   <script>
+    // ── Mobile menu ──
     function toggleMenu() {
       document.querySelector('.nav-links').classList.toggle('open');
     }
 
-    function handleSubmit(e) {
-      e.preventDefault();
-      document.getElementById('form-success').style.display = 'block';
-      e.target.reset();
+    // ── Typing effect ──
+    const names = ['Kabileshvarsan P K'];
+    let ni = 0, ci = 0, deleting = false;
+    const typedEl = document.querySelector('.typed-name');
+    function type() {
+      const current = names[ni];
+      if (!deleting) {
+        typedEl.textContent = current.slice(0, ++ci);
+        if (ci === current.length) { deleting = false; return; }
+      }
+      setTimeout(type, deleting ? 60 : 80);
     }
+    setTimeout(type, 800);
 
+    // ── Particle canvas ──
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let W, H, particles = [];
+    function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+    resize();
+    window.addEventListener('resize', resize);
+    class Particle {
+      constructor() { this.reset(); }
+      reset() {
+        this.x = Math.random() * W;
+        this.y = Math.random() * H;
+        this.r = Math.random() * 2 + 0.5;
+        this.dx = (Math.random() - 0.5) * 0.4;
+        this.dy = (Math.random() - 0.5) * 0.4;
+        this.alpha = Math.random() * 0.5 + 0.1;
+      }
+      update() {
+        this.x += this.dx; this.y += this.dy;
+        if (this.x < 0 || this.x > W || this.y < 0 || this.y > H) this.reset();
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(124,58,237,${this.alpha})`;
+        ctx.fill();
+      }
+    }
+    for (let i = 0; i < 80; i++) particles.push(new Particle());
+    function drawLines() {
+      for (let i = 0; i < particles.length; i++) {
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = particles[i].x - particles[j].x;
+          const dy = particles[i].y - particles[j].y;
+          const dist = Math.sqrt(dx*dx + dy*dy);
+          if (dist < 120) {
+            ctx.beginPath();
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.strokeStyle = `rgba(124,58,237,${0.12 * (1 - dist/120)})`;
+            ctx.lineWidth = 0.6;
+            ctx.stroke();
+          }
+        }
+      }
+    }
+    function animateParticles() {
+      ctx.clearRect(0, 0, W, H);
+      particles.forEach(p => { p.update(); p.draw(); });
+      drawLines();
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // ── Scroll reveal ──
+    const revealEls = document.querySelectorAll('.reveal, .timeline-item, .contact-card, .stat-box, .about-skills-tags span');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), e.target.dataset.delay || 0);
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    // stagger timeline items
+    document.querySelectorAll('.timeline-item').forEach((el, i) => {
+      el.dataset.delay = i * 120;
+    });
+    // stagger contact cards
+    document.querySelectorAll('.contact-card').forEach((el, i) => {
+      el.dataset.delay = i * 80;
+    });
+    // stagger stat boxes
+    document.querySelectorAll('.stat-box').forEach((el, i) => {
+      el.dataset.delay = i * 80;
+    });
+    // stagger skill tags
+    document.querySelectorAll('.about-skills-tags span').forEach((el, i) => {
+      el.dataset.delay = i * 60;
+    });
+
+    revealEls.forEach(el => observer.observe(el));
+
+    // ── Active nav on scroll ──
     const sections = document.querySelectorAll('section[id]');
     window.addEventListener('scroll', () => {
       let current = '';
@@ -455,6 +550,17 @@
         a.classList.remove('active');
         if (a.getAttribute('href') === '#' + current) a.classList.add('active');
       });
+      // navbar shadow on scroll
+      document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // ── Cursor glow ──
+    const glow = document.createElement('div');
+    glow.className = 'cursor-glow';
+    document.body.appendChild(glow);
+    document.addEventListener('mousemove', e => {
+      glow.style.left = e.clientX + 'px';
+      glow.style.top  = e.clientY + 'px';
     });
   </script>
 
